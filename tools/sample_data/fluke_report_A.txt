@@ -1,0 +1,32 @@
+=========================================
+FLUKE-CLASS INSULATION/EARTH TESTER
+=========================================
+Test Report
+Report ID: FK-2026-05-26-0001
+Date: 2026-05-26 09:14:22
+Operator: TECH-A
+Unit Under Test
+  Serial: UDC-2026-12347
+  Variant: V500
+  Customer order: CMD-78234
+
+Test Sequence
+[1/3] Earth bond resistance
+  Limit: < 0.3 ohm
+  Measured: 0.12 ohm
+  Result: PASS
+
+[2/3] Insulation resistance @ 500V DC
+  Limit: > 10 Mohm
+  Measured: 47.3 Mohm
+  Result: PASS
+
+[3/3] Leakage current @ 230V AC
+  Limit: < 0.5 mA
+  Measured: 0.18 mA
+  Result: PASS
+
+GLOBAL RESULT: PASS
+Test duration: 432 sec
+Operator signature: TECH-A
+=========================================
