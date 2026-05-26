@@ -19,4 +19,4 @@ The raw, un-anonymized source images are kept privately and are not part of this
 | `02-internal-wiring.jpg` | The inside of the bench enclosure. Color-coded pneumatic tubing (European convention : blue = air-spray, green = water, transparent = air-drive, yellow/orange = general air supply), brass T-fittings, rubber grommets for cable entry. Real workshop fabrication, not a polished prototype. |
 | `03-water-supply.jpg` | The autonomous water supply : 2 bottles (operation + purge cycle with cleaning tablet), under-bench plumbing. No connection to workshop tap water = the bench is mobile. |
 
-(File names above are placeholders — actual files will be added once anonymized.)
+Currently published : `01-front-panel-selector.jpg` (front view with 3-position selector) and `02-internal-wiring.jpg` (interior with color-coded tubing + brass T-fitting). A water/plumbing photo may be added in a future commit.
